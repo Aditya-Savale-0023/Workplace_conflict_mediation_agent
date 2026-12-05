@@ -1,0 +1,2038 @@
+[
+ {
+  "text": "The handoff fell apart because you never shared the requirements.",
+  "intent": "blame"
+ },
+ {
+  "text": "Honestly, this mess is on you, not on me.",
+  "intent": "blame"
+ },
+ {
+  "text": "You promised the specs weeks ago and nothing arrived.",
+  "intent": "blame"
+ },
+ {
+  "text": "Nobody on your side answered a single one of my emails.",
+  "intent": "blame"
+ },
+ {
+  "text": "It was your call to cut the testing time and now we are paying for it.",
+  "intent": "blame"
+ },
+ {
+  "text": "You are the reason we missed the release.",
+  "intent": "blame"
+ },
+ {
+  "text": "I kept asking and you kept brushing me off.",
+  "intent": "blame"
+ },
+ {
+  "text": "Every single sprint you change the scope halfway through.",
+  "intent": "blame"
+ },
+ {
+  "text": "You left me out of the meeting and then complained I was uninformed.",
+  "intent": "blame"
+ },
+ {
+  "text": "That delay is entirely down to your team.",
+  "intent": "blame"
+ },
+ {
+  "text": "You dumped the whole thing on me the night before it was due.",
+  "intent": "blame"
+ },
+ {
+  "text": "If you had read my messages we would not be here.",
+  "intent": "blame"
+ },
+ {
+  "text": "Your approval took eleven days, so of course we were late.",
+  "intent": "blame"
+ },
+ {
+  "text": "You always find a way to make it my problem.",
+  "intent": "blame"
+ },
+ {
+  "text": "The client was upset because you overpromised on their behalf.",
+  "intent": "blame"
+ },
+ {
+  "text": "You took the credit for work that three of us did.",
+  "intent": "blame"
+ },
+ {
+  "text": "Frankly you have been avoiding this conversation for weeks.",
+  "intent": "blame"
+ },
+ {
+  "text": "The mistake was yours, you signed off on that budget.",
+  "intent": "blame"
+ },
+ {
+  "text": "You never once checked in on how the work was going.",
+  "intent": "blame"
+ },
+ {
+  "text": "She is the one who lost the files, not me.",
+  "intent": "blame"
+ },
+ {
+  "text": "Your constant reassignments made the schedule impossible.",
+  "intent": "blame"
+ },
+ {
+  "text": "We were set up to fail by the way you ran the planning.",
+  "intent": "blame"
+ },
+ {
+  "text": "Because you ignored the warning, the data was wrong.",
+  "intent": "blame"
+ },
+ {
+  "text": "The whole thing slipped since you were unreachable all week.",
+  "intent": "blame"
+ },
+ {
+  "text": "You told the client a date without asking anyone who does the work.",
+  "intent": "blame"
+ },
+ {
+  "text": "It is unfair that I get blamed when you gave me the files late.",
+  "intent": "blame"
+ },
+ {
+  "text": "No, I am not going to take on a third project.",
+  "intent": "refuse"
+ },
+ {
+  "text": "That is a hard no from me.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I won't sign off on those numbers.",
+  "intent": "refuse"
+ },
+ {
+  "text": "There is no chance I will work weekends for this.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'm unable to agree to that arrangement.",
+  "intent": "refuse"
+ },
+ {
+  "text": "This offer is a non-starter for me.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I will not be taking those extra tasks.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I can't go along with this plan.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Sorry, but I decline the new schedule.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I am not okay with this at all.",
+  "intent": "refuse"
+ },
+ {
+  "text": "That proposal is unacceptable to me.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'm not signing anything that puts that on my plate.",
+  "intent": "refuse"
+ },
+ {
+  "text": "No deal, forty-eight hours a week is far too much.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I won't be doing that, full stop.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Not a chance, I turned down that kind of workload before.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I do not consent to those terms.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'm not prepared to cover another team's backlog.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Can't do it, I'm already at my limit.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I reject the idea that I should cover the shortfall.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Absolutely not, I refuse to be moved off the project.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I am not comfortable agreeing to this.",
+  "intent": "refuse"
+ },
+ {
+  "text": "It doesn't work for me, so I'll have to say no.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I will not go along with giving up the lead role.",
+  "intent": "refuse"
+ },
+ {
+  "text": "That is not something I can accept.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'm not willing to reduce the budget any further.",
+  "intent": "refuse"
+ },
+ {
+  "text": "The answer is no.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Yes, I accept the whole proposal as it is written.",
+  "intent": "accept"
+ },
+ {
+  "text": "That is fine with me, let us go ahead with it.",
+  "intent": "accept"
+ },
+ {
+  "text": "I agree with these terms.",
+  "intent": "accept"
+ },
+ {
+  "text": "Okay, I am happy to accept the package you described.",
+  "intent": "accept"
+ },
+ {
+  "text": "Agreed, I can live with that and sign it.",
+  "intent": "accept"
+ },
+ {
+  "text": "That works for me, thank you for putting it together.",
+  "intent": "accept"
+ },
+ {
+  "text": "I fully accept the proposal.",
+  "intent": "accept"
+ },
+ {
+  "text": "Sounds reasonable, I am in.",
+  "intent": "accept"
+ },
+ {
+  "text": "I'm good with all of it, let's finalise.",
+  "intent": "accept"
+ },
+ {
+  "text": "Yes, I approve the agreement.",
+  "intent": "accept"
+ },
+ {
+  "text": "I think that is a fair outcome and I accept it.",
+  "intent": "accept"
+ },
+ {
+  "text": "Fine, I will go with the complete proposal.",
+  "intent": "accept"
+ },
+ {
+  "text": "You have my agreement on the terms as stated.",
+  "intent": "accept"
+ },
+ {
+  "text": "I accept the offer in full.",
+  "intent": "accept"
+ },
+ {
+  "text": "This is acceptable to me, I agree to everything you listed.",
+  "intent": "accept"
+ },
+ {
+  "text": "Great, that solves it, I accept.",
+  "intent": "accept"
+ },
+ {
+  "text": "I am fine with the entire package.",
+  "intent": "accept"
+ },
+ {
+  "text": "Works for me. Please write it up.",
+  "intent": "accept"
+ },
+ {
+  "text": "I consent to the agreement as proposed.",
+  "intent": "accept"
+ },
+ {
+  "text": "Yes to all of it, I agree.",
+  "intent": "accept"
+ },
+ {
+  "text": "That is a deal, I accept the terms.",
+  "intent": "accept"
+ },
+ {
+  "text": "I'm on board with the whole plan.",
+  "intent": "accept"
+ },
+ {
+  "text": "We have a deal, I accept the proposal.",
+  "intent": "accept"
+ },
+ {
+  "text": "Understood and agreed, I will sign.",
+  "intent": "accept"
+ },
+ {
+  "text": "I never said that to you.",
+  "intent": "disagree"
+ },
+ {
+  "text": "You have the facts wrong here.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That's simply untrue, check the log.",
+  "intent": "disagree"
+ },
+ {
+  "text": "No, that is not an accurate description of the meeting.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I did not agree to that deadline, it was never discussed.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I don't see it that way; the records show something else.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That claim is false.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I never promised her a promotion.",
+  "intent": "disagree"
+ },
+ {
+  "text": "You are misrepresenting what I said.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That's not how I remember the conversation.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I dispute that version of events.",
+  "intent": "disagree"
+ },
+ {
+  "text": "Not true, the email was sent on Monday.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That is incorrect, I was not on leave that week.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I never told anyone the work was finished.",
+  "intent": "disagree"
+ },
+ {
+  "text": "It did not go like that; I have the chat history.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I disagree with how you described my role.",
+  "intent": "disagree"
+ },
+ {
+  "text": "The dates you quoted are wrong.",
+  "intent": "disagree"
+ },
+ {
+  "text": "Wrong, I was never given that file.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I strongly disagree with that summary.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That is a distortion of what I actually said.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I have no recollection of agreeing to that.",
+  "intent": "disagree"
+ },
+ {
+  "text": "What you just said does not match the facts.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I never approved any extra budget.",
+  "intent": "disagree"
+ },
+ {
+  "text": "Fix this by Friday or I am going to HR.",
+  "intent": "threat"
+ },
+ {
+  "text": "If this is not resolved I will take it to the director.",
+  "intent": "threat"
+ },
+ {
+  "text": "I will make sure everyone hears about this unless you back down.",
+  "intent": "threat"
+ },
+ {
+  "text": "Do it my way, or you will regret it.",
+  "intent": "threat"
+ },
+ {
+  "text": "Either you drop the complaint or I quit.",
+  "intent": "threat"
+ },
+ {
+  "text": "I'll escalate this to the board if nothing changes.",
+  "intent": "threat"
+ },
+ {
+  "text": "One more week of this and I am handing in my notice.",
+  "intent": "threat"
+ },
+ {
+  "text": "Reverse the decision, otherwise I file a formal grievance.",
+  "intent": "threat"
+ },
+ {
+  "text": "You will hear from my lawyer if this continues.",
+  "intent": "threat"
+ },
+ {
+  "text": "I'll go over your head if you keep ignoring me.",
+  "intent": "threat"
+ },
+ {
+  "text": "Remove her from the project or I leave the company.",
+  "intent": "threat"
+ },
+ {
+  "text": "I will report you to the client if you do not pay up.",
+  "intent": "threat"
+ },
+ {
+  "text": "Change the review or I will make this public.",
+  "intent": "threat"
+ },
+ {
+  "text": "Back off, or I resign tomorrow.",
+  "intent": "threat"
+ },
+ {
+  "text": "Approve my request or I will take this to the union.",
+  "intent": "threat"
+ },
+ {
+  "text": "I swear I will go to your boss if this goes on.",
+  "intent": "threat"
+ },
+ {
+  "text": "Accept my terms or this is going all the way up.",
+  "intent": "threat"
+ },
+ {
+  "text": "Unless the rating is changed, I am escalating.",
+  "intent": "threat"
+ },
+ {
+  "text": "Meet my demands or I stop working on it.",
+  "intent": "threat"
+ },
+ {
+  "text": "I am willing to meet you halfway on the deadline.",
+  "intent": "concession"
+ },
+ {
+  "text": "I could drop my demand to 40 hours if that helps.",
+  "intent": "concession"
+ },
+ {
+  "text": "Fine, I can bend a little on the budget.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'd be prepared to give up the lead role in exchange for a clear plan.",
+  "intent": "concession"
+ },
+ {
+  "text": "Maybe we can split the tasks and each take half.",
+  "intent": "concession"
+ },
+ {
+  "text": "I can reduce what I asked for if the deadline stays.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'm open to a compromise on the schedule.",
+  "intent": "concession"
+ },
+ {
+  "text": "Perhaps I could extend the due date by a few days.",
+  "intent": "concession"
+ },
+ {
+  "text": "I can accept 42 hours but only if the contractor is hired.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'm ready to adjust my request, within reason.",
+  "intent": "concession"
+ },
+ {
+  "text": "I would be willing to share the credit with her.",
+  "intent": "concession"
+ },
+ {
+  "text": "Let me back down a bit on the workload.",
+  "intent": "concession"
+ },
+ {
+  "text": "I can come down on the budget, but not all the way.",
+  "intent": "concession"
+ },
+ {
+  "text": "It would work if the deadline moved by a week.",
+  "intent": "concession"
+ },
+ {
+  "text": "I could live with 41 hours if the tracker is shared.",
+  "intent": "concession"
+ },
+ {
+  "text": "Okay, I can flex on the meeting times.",
+  "intent": "concession"
+ },
+ {
+  "text": "I will agree to the deadline only if I get one more person.",
+  "intent": "concession"
+ },
+ {
+  "text": "Perhaps there is a middle ground on the hours.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'm willing to give a little here.",
+  "intent": "concession"
+ },
+ {
+  "text": "I accept the budget, but not the hours.",
+  "intent": "concession"
+ },
+ {
+  "text": "That works if the review is done by Monday.",
+  "intent": "concession"
+ },
+ {
+  "text": "I can go along with that provided the extra work is logged.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'm prepared to lower my ask if you meet me partway.",
+  "intent": "concession"
+ },
+ {
+  "text": "I might accept it if the contract limit is respected.",
+  "intent": "concession"
+ },
+ {
+  "text": "I propose we rotate the weekend cover every second week.",
+  "intent": "offer"
+ },
+ {
+  "text": "How about a budget of 3500 and a deadline of ten days?",
+  "intent": "offer"
+ },
+ {
+  "text": "What if we hired a contractor for the report?",
+  "intent": "offer"
+ },
+ {
+  "text": "I suggest splitting the project into two owners.",
+  "intent": "offer"
+ },
+ {
+  "text": "Let me take the client calls and you handle the reporting.",
+  "intent": "offer"
+ },
+ {
+  "text": "I can take the Monday review, if you take Wednesday.",
+  "intent": "offer"
+ },
+ {
+  "text": "I recommend a shared tracker with weekly check-ins.",
+  "intent": "offer"
+ },
+ {
+  "text": "Why not move two tasks to the new hire?",
+  "intent": "offer"
+ },
+ {
+  "text": "I'll take the first draft, and you review it.",
+  "intent": "offer"
+ },
+ {
+  "text": "My proposal is 40 hours a week with a deadline in nine days.",
+  "intent": "offer"
+ },
+ {
+  "text": "We could share the lead role for this quarter.",
+  "intent": "offer"
+ },
+ {
+  "text": "Let's share the on-call duty between the three of us.",
+  "intent": "offer"
+ },
+ {
+  "text": "I offer to write the handover notes myself.",
+  "intent": "offer"
+ },
+ {
+  "text": "What about extending the deadline to two weeks?",
+  "intent": "offer"
+ },
+ {
+  "text": "I would suggest a trial period of one month.",
+  "intent": "offer"
+ },
+ {
+  "text": "Could we try a budget of 4000 with 42 hours?",
+  "intent": "offer"
+ },
+ {
+  "text": "I can cover the support queue if someone else covers releases.",
+  "intent": "offer"
+ },
+ {
+  "text": "How would it be if I owned design and she owned delivery?",
+  "intent": "offer"
+ },
+ {
+  "text": "Let's split the cost with the other department.",
+  "intent": "offer"
+ },
+ {
+  "text": "I will take two of the five tasks.",
+  "intent": "offer"
+ },
+ {
+  "text": "One option: reduce my hours to 38 and add a part-timer.",
+  "intent": "offer"
+ },
+ {
+  "text": "I propose a written plan reviewed every Friday.",
+  "intent": "offer"
+ },
+ {
+  "text": "Could you please send me the project timeline?",
+  "intent": "request"
+ },
+ {
+  "text": "I would like a written record of what we agree.",
+  "intent": "request"
+ },
+ {
+  "text": "Can I have a copy of the email chain?",
+  "intent": "request"
+ },
+ {
+  "text": "I need more time to look at the numbers.",
+  "intent": "request"
+ },
+ {
+  "text": "Please include me in the planning meetings from now on.",
+  "intent": "request"
+ },
+ {
+  "text": "Can you clarify who owns the final sign-off?",
+  "intent": "request"
+ },
+ {
+  "text": "I want to see the workload data before we continue.",
+  "intent": "request"
+ },
+ {
+  "text": "Would it be possible to get an extra person on this?",
+  "intent": "request"
+ },
+ {
+  "text": "Could we have a short break before we continue?",
+  "intent": "request"
+ },
+ {
+  "text": "Please let me finish before you respond.",
+  "intent": "request"
+ },
+ {
+  "text": "I need a clear owner for each task.",
+  "intent": "request"
+ },
+ {
+  "text": "May I see the budget breakdown?",
+  "intent": "request"
+ },
+ {
+  "text": "I'd like some help prioritising these tasks.",
+  "intent": "request"
+ },
+ {
+  "text": "Could someone tell me what the deadline actually is?",
+  "intent": "request"
+ },
+ {
+  "text": "Can we please agree on one channel for updates?",
+  "intent": "request"
+ },
+ {
+  "text": "I want my objections noted in the record.",
+  "intent": "request"
+ },
+ {
+  "text": "Would you mind explaining how the hours were calculated?",
+  "intent": "request"
+ },
+ {
+  "text": "Please give me a day to think it over.",
+  "intent": "request"
+ },
+ {
+  "text": "Can I ask that the minutes are shared with everyone?",
+  "intent": "request"
+ },
+ {
+  "text": "I need clarity on what is expected of me.",
+  "intent": "request"
+ },
+ {
+  "text": "Please share the evaluation criteria with me.",
+  "intent": "request"
+ },
+ {
+  "text": "I will send the revised plan by Thursday.",
+  "intent": "promise"
+ },
+ {
+  "text": "I promise to keep you updated every morning.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll have the data cleaned and shared by next Monday.",
+  "intent": "promise"
+ },
+ {
+  "text": "You have my word, I will finish the review this week.",
+  "intent": "promise"
+ },
+ {
+  "text": "I commit to attending every planning meeting.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll make sure the client report goes out on time.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will deliver the first draft within three days.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will check in with the team daily until it is done.",
+  "intent": "promise"
+ },
+ {
+  "text": "I promise this will not happen again.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll submit the budget request by the end of next week.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will review her section before the weekend.",
+  "intent": "promise"
+ },
+ {
+  "text": "From now on I will copy you on every decision.",
+  "intent": "promise"
+ },
+ {
+  "text": "I commit to handing over my notes within two days.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will prepare the summary for the next meeting.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll fix the report and resend it tonight.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will make sure you get early notice of any delay.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will share the access credentials tomorrow.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will look into the invoice and respond by Wednesday.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll take care of the booking this afternoon.",
+  "intent": "promise"
+ },
+ {
+  "text": "He keeps making comments about my body in front of the team.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "My manager shouted at me in front of everyone and I felt threatened.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I have been bullied by my supervisor since I joined.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "She touched me on the shoulder after I said stop.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I was passed over because of my age and I think that is discrimination.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He sent me messages late at night that made me uncomfortable.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I am afraid of going into the office because of how he treats me.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He told me I would lose my job if I reported him.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "They make jokes about my religion every day.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "My boss has been intimidating me whenever I raise a concern.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I was humiliated in a meeting because of my accent.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "There was an incident where he blocked the door and wouldn't let me leave.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I think I am being treated differently because I am a woman.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He yells at me whenever I speak up, and it is getting worse.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "She has been spreading rumours about me to push me out.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I am scared to speak up because he said there would be consequences.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He grabbed my arm during the argument.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I received threats after I filed the complaint.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "This is retaliation for raising the safety problem.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "The warehouse floor is unsafe and nobody will fix it despite my reports.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He keeps making sexual remarks about me.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "Someone is stalking me around the building.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "The report was delivered on the twelfth.",
+  "intent": "statement"
+ },
+ {
+  "text": "We had a meeting on Tuesday about the roadmap.",
+  "intent": "statement"
+ },
+ {
+  "text": "My contract says thirty-eight hours per week.",
+  "intent": "statement"
+ },
+ {
+  "text": "The team has five people and two are on leave.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was working on the migration at that time.",
+  "intent": "statement"
+ },
+ {
+  "text": "The budget for this quarter was set in January.",
+  "intent": "statement"
+ },
+ {
+  "text": "There are three open tasks on the board.",
+  "intent": "statement"
+ },
+ {
+  "text": "Last month we moved the launch to March.",
+  "intent": "statement"
+ },
+ {
+  "text": "I joined this team about two years ago.",
+  "intent": "statement"
+ },
+ {
+  "text": "The client call is scheduled for Friday afternoon.",
+  "intent": "statement"
+ },
+ {
+  "text": "The invoice was approved by finance.",
+  "intent": "statement"
+ },
+ {
+  "text": "She works remotely on Wednesdays.",
+  "intent": "statement"
+ },
+ {
+  "text": "Our sprint ends next week.",
+  "intent": "statement"
+ },
+ {
+  "text": "The file was uploaded to the shared folder.",
+  "intent": "statement"
+ },
+ {
+  "text": "I have been on the project since the kickoff.",
+  "intent": "statement"
+ },
+ {
+  "text": "That is what the calendar shows.",
+  "intent": "statement"
+ },
+ {
+  "text": "Two tasks were handed to Sam last week.",
+  "intent": "statement"
+ },
+ {
+  "text": "The tracker was last updated on Monday.",
+  "intent": "statement"
+ },
+ {
+  "text": "The office will be closed on the holiday.",
+  "intent": "statement"
+ },
+ {
+  "text": "I am responsible for the reporting stream.",
+  "intent": "statement"
+ },
+ {
+  "text": "The data came in a day before the deadline.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was away for two days earlier this month.",
+  "intent": "statement"
+ },
+ {
+  "text": "We use the same template for all client reports.",
+  "intent": "statement"
+ },
+ {
+  "text": "I don't hold you responsible for the outage.",
+  "intent": "statement"
+ },
+ {
+  "text": "It was nobody's fault, the server simply failed.",
+  "intent": "statement"
+ },
+ {
+  "text": "No one has been rude to me; my concern is the roster.",
+  "intent": "statement"
+ },
+ {
+  "text": "I am not saying you did anything wrong.",
+  "intent": "statement"
+ },
+ {
+  "text": "There has been no bullying, I just disagree on priorities.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was not threatened, I only felt rushed.",
+  "intent": "statement"
+ },
+ {
+  "text": "This is not about discrimination, it is a question of hours.",
+  "intent": "statement"
+ },
+ {
+  "text": "I'm not accusing anyone of anything.",
+  "intent": "statement"
+ },
+ {
+  "text": "Right, I see.",
+  "intent": "statement"
+ },
+ {
+  "text": "Fine, go on.",
+  "intent": "statement"
+ },
+ {
+  "text": "Hmm, let me think.",
+  "intent": "statement"
+ },
+ {
+  "text": "Thanks for explaining.",
+  "intent": "statement"
+ },
+ {
+  "text": "Okay, understood.",
+  "intent": "statement"
+ },
+ {
+  "text": "I'm afraid I will be late to the call.",
+  "intent": "statement"
+ },
+ {
+  "text": "I won't be in on Friday, I have a dentist appointment.",
+  "intent": "statement"
+ },
+ {
+  "text": "I did not say anything about quitting.",
+  "intent": "statement"
+ },
+ {
+  "text": "If someone were to feel unsafe, they would of course tell HR; this is not that.",
+  "intent": "statement"
+ },
+ {
+  "text": "I have never felt unsafe here.",
+  "intent": "statement"
+ },
+ {
+  "text": "Never mind, it was only a question.",
+  "intent": "statement"
+ },
+ {
+  "text": "That is not a problem for me, I was only checking.",
+  "intent": "statement"
+ },
+ {
+  "text": "Nobody is blaming the team for this.",
+  "intent": "statement"
+ },
+ {
+  "text": "I wouldn't call it a conflict, more a difference of opinion.",
+  "intent": "statement"
+ },
+ {
+  "text": "I will not hand over the client list.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I can't take that on, sorry.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I won't send the data on Friday, that is not happening.",
+  "intent": "refuse"
+ },
+ {
+  "text": "No, I'm not accepting the new rota.",
+  "intent": "refuse"
+ },
+ {
+  "text": "There's no way I'm agreeing to that.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I do not want any part of that arrangement.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I am not going to approve it.",
+  "intent": "refuse"
+ },
+ {
+  "text": "That never happened.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I did not say I would cover the weekend.",
+  "intent": "disagree"
+ },
+ {
+  "text": "It is not true that I missed the meeting.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I was not told about any deadline change.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I'm not thrilled, but I can accept 40 hours if the rota stays fixed.",
+  "intent": "concession"
+ },
+ {
+  "text": "I would agree to the budget as long as the review happens in June.",
+  "intent": "concession"
+ },
+ {
+  "text": "It's fine by me provided nothing else gets added.",
+  "intent": "concession"
+ },
+ {
+  "text": "I can agree to two of the three terms.",
+  "intent": "concession"
+ },
+ {
+  "text": "My open task count is far higher than my colleagues' and I cannot keep this up.",
+  "intent": "statement"
+ },
+ {
+  "text": "I have too much on my plate and need some of it moved.",
+  "intent": "statement"
+ },
+ {
+  "text": "The workload has been heavy since the migration started.",
+  "intent": "statement"
+ },
+ {
+  "text": "I am exhausted by the pace of this project.",
+  "intent": "statement"
+ },
+ {
+  "text": "Two people left and their work landed on me.",
+  "intent": "statement"
+ },
+ {
+  "text": "I cannot sustain these hours for much longer.",
+  "intent": "statement"
+ },
+ {
+  "text": "The rota changed and nobody told me.",
+  "intent": "statement"
+ },
+ {
+  "text": "I feel overlooked when the planning meetings happen without me.",
+  "intent": "statement"
+ },
+ {
+  "text": "I am worried the deadline cannot be met with the current staffing.",
+  "intent": "statement"
+ },
+ {
+  "text": "It has been a stressful quarter for the whole team.",
+  "intent": "statement"
+ },
+ {
+  "text": "Something happened between us last month that I would rather not go into, but I need to be kept away from him.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I do not want to describe what he did, only that I cannot be in the same room as him again.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He has been following me to my car after shifts.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I have been dreading every meeting with him since he cornered me last week.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "After I said no, he made my working life miserable and hinted it would get worse.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "The way he speaks to me when we are alone makes me very uncomfortable.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "It would be great if someone could draft the minutes after each session.",
+  "intent": "request"
+ },
+ {
+  "text": "I was hoping we might get a clearer picture of who owns the escalation queue.",
+  "intent": "request"
+ },
+ {
+  "text": "Is there any way the roster could be posted two weeks ahead instead of one?",
+  "intent": "request"
+ },
+ {
+  "text": "Would you mind sending me the original brief so I can compare?",
+  "intent": "request"
+ },
+ {
+  "text": "A written timeline of what happened would go a long way for me.",
+  "intent": "request"
+ },
+ {
+  "text": "Might we invite the product owner to the next conversation?",
+  "intent": "request"
+ },
+ {
+  "text": "I'd be grateful for a quieter spot to take client calls.",
+  "intent": "request"
+ },
+ {
+  "text": "Could somebody confirm the leave dates in writing?",
+  "intent": "request"
+ },
+ {
+  "text": "What I'm after is a fair look at how tickets are assigned.",
+  "intent": "request"
+ },
+ {
+  "text": "Let's get the finance contact on a call, if that is possible.",
+  "intent": "request"
+ },
+ {
+  "text": "I'd like to see the performance data used for the ranking.",
+  "intent": "request"
+ },
+ {
+  "text": "Can we get a neutral person to review the handover checklist?",
+  "intent": "request"
+ },
+ {
+  "text": "Perhaps the two of you could share the calendar so overlaps show up.",
+  "intent": "request"
+ },
+ {
+  "text": "I would welcome a proper induction plan for the new starters.",
+  "intent": "request"
+ },
+ {
+  "text": "Do you mind if we revisit the parking allocation?",
+  "intent": "request"
+ },
+ {
+  "text": "Kindly forward me the contract clause you are referring to.",
+  "intent": "request"
+ },
+ {
+  "text": "Some clarity on who signs off the purchase orders would be welcome.",
+  "intent": "request"
+ },
+ {
+  "text": "It'd mean a lot to have my hours confirmed before the month starts.",
+  "intent": "request"
+ },
+ {
+  "text": "Please arrange for the printer room to be unlocked earlier.",
+  "intent": "request"
+ },
+ {
+  "text": "I need somebody to take the late phone queue on Tuesdays.",
+  "intent": "request"
+ },
+ {
+  "text": "Can the weekly report be moved to Mondays?",
+  "intent": "request"
+ },
+ {
+  "text": "Would it be too much to ask for a single point of contact at the vendor?",
+  "intent": "request"
+ },
+ {
+  "text": "It could help to have the delivery targets listed in one place.",
+  "intent": "request"
+ },
+ {
+  "text": "We should probably get someone from legal to read this first, if you agree.",
+  "intent": "request"
+ },
+ {
+  "text": "I would go along with it so long as the cover for my leave is arranged first.",
+  "intent": "concession"
+ },
+ {
+  "text": "That's fine with me provided the training budget is not touched.",
+  "intent": "concession"
+ },
+ {
+  "text": "Yes, I can accept the new shifts, but only if the transport allowance stays.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'm okay with the plan on the condition that it is reviewed in two months.",
+  "intent": "concession"
+ },
+ {
+  "text": "We have a deal, unless the board changes the headcount before then.",
+  "intent": "concession"
+ },
+ {
+  "text": "I could sign that, as long as the wording about overtime stays out.",
+  "intent": "concession"
+ },
+ {
+  "text": "Count me in, though I would want the handover completed beforehand.",
+  "intent": "concession"
+ },
+ {
+  "text": "I will agree to the split provided the junior staff are told too.",
+  "intent": "concession"
+ },
+ {
+  "text": "It works for me when the client has approved the revised date.",
+  "intent": "concession"
+ },
+ {
+  "text": "Sure, I'll take the earlier deadline if the data arrives on schedule.",
+  "intent": "concession"
+ },
+ {
+  "text": "I like the budget portion, but I can't commit to the weekend part.",
+  "intent": "concession"
+ },
+ {
+  "text": "The timeline is fine; the reporting duties are where I hesitate.",
+  "intent": "concession"
+ },
+ {
+  "text": "I agree on the headcount, yet I still dispute the budget figure.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'm only partly on board: the rota yes, the bonus rules no.",
+  "intent": "concession"
+ },
+ {
+  "text": "You're right that I let the report slip, and I'm sorry for it.",
+  "intent": "concession"
+ },
+ {
+  "text": "I recognise my part in the confusion and I'm ready to meet you partway.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'll step back from chairing the meeting if that eases things.",
+  "intent": "concession"
+ },
+ {
+  "text": "I can let go of the window desk if we sort out the rest.",
+  "intent": "concession"
+ },
+ {
+  "text": "I concede that the instructions were unclear on my side.",
+  "intent": "concession"
+ },
+ {
+  "text": "Fair enough, I'll bring my ask down a little.",
+  "intent": "concession"
+ },
+ {
+  "text": "I'd be willing to trim my request if you could move a bit too.",
+  "intent": "concession"
+ },
+ {
+  "text": "Alright, I'll shift my start time to accommodate the team.",
+  "intent": "concession"
+ },
+ {
+  "text": "I might be able to live with fewer hours, provided I keep the lead role.",
+  "intent": "concession"
+ },
+ {
+  "text": "That could work, subject to my manager signing it off.",
+  "intent": "concession"
+ },
+ {
+  "text": "I haven't been bullied or threatened, we simply see the budget differently.",
+  "intent": "statement"
+ },
+ {
+  "text": "No one has acted inappropriately towards me, I just feel overlooked.",
+  "intent": "statement"
+ },
+ {
+  "text": "To be clear, I'm not saying there was any harassment; the issue is the rota.",
+  "intent": "statement"
+ },
+ {
+  "text": "There was never any shouting, only a firm discussion.",
+  "intent": "statement"
+ },
+ {
+  "text": "I wouldn't call it discrimination, more a misunderstanding about the process.",
+  "intent": "statement"
+ },
+ {
+  "text": "He didn't touch me or even raise his voice, we just disagreed.",
+  "intent": "statement"
+ },
+ {
+  "text": "Nothing unsafe happened, so there is no need to treat this as an incident.",
+  "intent": "statement"
+ },
+ {
+  "text": "I don't feel threatened at all; I'm frustrated by the delays.",
+  "intent": "statement"
+ },
+ {
+  "text": "It wasn't abusive, it was awkward.",
+  "intent": "statement"
+ },
+ {
+  "text": "No, I have not been intimidated by anyone on the team.",
+  "intent": "statement"
+ },
+ {
+  "text": "The week has been hectic and nobody has had time to talk.",
+  "intent": "statement"
+ },
+ {
+  "text": "I'm still working out whether this is worth raising.",
+  "intent": "statement"
+ },
+ {
+  "text": "Maybe it's nothing, but the mood changed after the merger.",
+  "intent": "statement"
+ },
+ {
+  "text": "That's not something I have a view on right now.",
+  "intent": "statement"
+ },
+ {
+  "text": "We changed offices in spring and the routine hasn't settled.",
+  "intent": "statement"
+ },
+ {
+  "text": "I'm not entirely sure how I feel about the new reporting line.",
+  "intent": "statement"
+ },
+ {
+  "text": "There are two sides to this and I can see both.",
+  "intent": "statement"
+ },
+ {
+  "text": "The numbers came in lower than expected for the second month running.",
+  "intent": "statement"
+ },
+ {
+  "text": "Honestly, it has been an odd few weeks.",
+  "intent": "statement"
+ },
+ {
+  "text": "I guess that depends on who you ask.",
+  "intent": "statement"
+ },
+ {
+  "text": "It rained all week and half the crew were off sick.",
+  "intent": "statement"
+ },
+ {
+  "text": "I'm not sure that is quite how it went.",
+  "intent": "statement"
+ },
+ {
+  "text": "Some people are happy, others aren't, which is normal I suppose.",
+  "intent": "statement"
+ },
+ {
+  "text": "Probably, though I have not checked.",
+  "intent": "statement"
+ },
+ {
+  "text": "We had a similar discussion last year, as far as I recall.",
+  "intent": "statement"
+ },
+ {
+  "text": "It's been difficult to get everyone in one room.",
+  "intent": "statement"
+ },
+ {
+  "text": "I wasn't in that meeting so I can't say.",
+  "intent": "statement"
+ },
+ {
+  "text": "Tuesday is usually when the orders pile up.",
+  "intent": "statement"
+ },
+ {
+  "text": "You left the client waiting for a week and then acted surprised when they complained.",
+  "intent": "blame"
+ },
+ {
+  "text": "Had you read the contract, none of this would have happened.",
+  "intent": "blame"
+ },
+ {
+  "text": "It's because of your late approvals that the project slipped.",
+  "intent": "blame"
+ },
+ {
+  "text": "You always pass the awkward jobs to me and keep the easy ones.",
+  "intent": "blame"
+ },
+ {
+  "text": "She was supposed to tell the team about the change and she didn't.",
+  "intent": "blame"
+ },
+ {
+  "text": "The complaint came in because of how you handled the refund.",
+  "intent": "blame"
+ },
+ {
+  "text": "That error is yours, you signed off the figures yourself.",
+  "intent": "blame"
+ },
+ {
+  "text": "He skipped the briefing and now everyone is paying for it.",
+  "intent": "blame"
+ },
+ {
+  "text": "You never gave me a chance to fix it before escalating.",
+  "intent": "blame"
+ },
+ {
+  "text": "You took the decision without asking anyone and left us to clean up.",
+  "intent": "blame"
+ },
+ {
+  "text": "Our targets were missed because you moved the goalposts.",
+  "intent": "blame"
+ },
+ {
+  "text": "This is the result of you not listening to the warnings.",
+  "intent": "blame"
+ },
+ {
+  "text": "I told you twice about the leak and you did nothing.",
+  "intent": "blame"
+ },
+ {
+  "text": "It's you who keeps rewriting the plan halfway through.",
+  "intent": "blame"
+ },
+ {
+  "text": "You presented my analysis as your own in the board meeting.",
+  "intent": "blame"
+ },
+ {
+  "text": "The mix-up with the rota is entirely on you.",
+  "intent": "blame"
+ },
+ {
+  "text": "Everything slows down when your team is involved.",
+  "intent": "blame"
+ },
+ {
+  "text": "It was you who forgot to renew the licence.",
+  "intent": "blame"
+ },
+ {
+  "text": "You made a promise to the customer that we couldn't keep.",
+  "intent": "blame"
+ },
+ {
+  "text": "You're the reason three people have quit this year.",
+  "intent": "blame"
+ },
+ {
+  "text": "I will send over the signed forms before close of business on Thursday.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll be the one to contact the supplier and confirm by the weekend.",
+  "intent": "promise"
+ },
+ {
+  "text": "From now on I'll tell you before changing any client appointment.",
+  "intent": "promise"
+ },
+ {
+  "text": "I give you my word that I'll cover the Saturday desk next month.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will finish the audit write-up by the twentieth.",
+  "intent": "promise"
+ },
+ {
+  "text": "I promise to be at the review each week without fail.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll get the budget breakdown to you within two days.",
+  "intent": "promise"
+ },
+ {
+  "text": "I commit to updating the tracker every morning.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll make sure the new starter gets a proper induction this week.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will draft the policy note and share it by next Wednesday.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'm going to follow up with the vendor first thing tomorrow.",
+  "intent": "promise"
+ },
+ {
+  "text": "You can rely on me to book the room before the session.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will log every call from now on and send you the summary on Fridays.",
+  "intent": "promise"
+ },
+ {
+  "text": "I shall deliver the prototype by the end of the quarter.",
+  "intent": "promise"
+ },
+ {
+  "text": "Starting Monday, I'll sit in on your team briefing.",
+  "intent": "promise"
+ },
+ {
+  "text": "I undertake to reply to your messages within one working day.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'll personally walk the client through the changes before launch.",
+  "intent": "promise"
+ },
+ {
+  "text": "I will prepare the handover pack and give it to you next week.",
+  "intent": "promise"
+ },
+ {
+  "text": "I'm not going to accept a cut to my hours, sorry.",
+  "intent": "refuse"
+ },
+ {
+  "text": "That proposal is a non-starter for me.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I can't go along with an arrangement that leaves me covering both roles.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Absolutely not, I won't sign that.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I have to say no to the revised schedule.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I won't take on another project this quarter.",
+  "intent": "refuse"
+ },
+ {
+  "text": "No chance. The terms as they stand are unacceptable to me.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I am unable to accept the figure you've put forward.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'm declining the offer; it doesn't address my concerns.",
+  "intent": "refuse"
+ },
+ {
+  "text": "This isn't something I'm prepared to agree to.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'd rather walk away than take that deal.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I'm not happy to commit to those dates.",
+  "intent": "refuse"
+ },
+ {
+  "text": "It's a no from me on the overtime clause.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I will not be moved on the weekend cover.",
+  "intent": "refuse"
+ },
+ {
+  "text": "That just doesn't work for my team, so I must refuse.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I reject the idea of splitting the budget that way.",
+  "intent": "refuse"
+ },
+ {
+  "text": "I can't support that, and I won't pretend otherwise.",
+  "intent": "refuse"
+ },
+ {
+  "text": "Thanks, but no. That arrangement doesn't suit me.",
+  "intent": "refuse"
+ },
+ {
+  "text": "What about I do mornings and you cover the afternoon calls?",
+  "intent": "offer"
+ },
+ {
+  "text": "I could offer a four-day week with a review after the first month.",
+  "intent": "offer"
+ },
+ {
+  "text": "Let me suggest splitting the extra cost between our two teams.",
+  "intent": "offer"
+ },
+ {
+  "text": "How would it be if I mentored the trainee and you handled the paperwork?",
+  "intent": "offer"
+ },
+ {
+  "text": "I'm able to put in 35 hours if the Friday meeting is dropped.",
+  "intent": "offer"
+ },
+ {
+  "text": "As a middle path, we could set the deadline at day nine.",
+  "intent": "offer"
+ },
+ {
+  "text": "I'll put forward a trial of the shared inbox for six weeks.",
+  "intent": "offer"
+ },
+ {
+  "text": "Perhaps a rotating lead each sprint would work for both of us.",
+  "intent": "offer"
+ },
+ {
+  "text": "My proposal: I keep the budget at 2000 and you add two reviewers.",
+  "intent": "offer"
+ },
+ {
+  "text": "Would you consider 38 hours with flexible start times?",
+  "intent": "offer"
+ },
+ {
+  "text": "I can cover the first half of the month if you take the second.",
+  "intent": "offer"
+ },
+ {
+  "text": "How about weekly check-ins in place of the daily reports?",
+  "intent": "offer"
+ },
+ {
+  "text": "We might alternate who runs the Monday call.",
+  "intent": "offer"
+ },
+ {
+  "text": "I can take the tickets about billing and leave the rest to you.",
+  "intent": "offer"
+ },
+ {
+  "text": "Why don't we try alternate weekends and see how it feels?",
+  "intent": "offer"
+ },
+ {
+  "text": "I'd suggest a split of 60 percent of the work to me and 40 to you.",
+  "intent": "offer"
+ },
+ {
+  "text": "I could give up Fridays if I get the lead on the client account.",
+  "intent": "offer"
+ },
+ {
+  "text": "Here's an idea: we share the on-call duty and report to the same person.",
+  "intent": "offer"
+ },
+ {
+  "text": "That doesn't match what is in the email thread.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I'm not convinced the delay was caused by my team.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I would say the opposite is true.",
+  "intent": "disagree"
+ },
+ {
+  "text": "No, the log shows a different date.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I read the policy differently, and I think you've misquoted it.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That's an overstatement and you know it.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I don't see the evidence for that claim.",
+  "intent": "disagree"
+ },
+ {
+  "text": "The numbers in the spreadsheet tell another story.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I'd dispute that characterisation of the meeting.",
+  "intent": "disagree"
+ },
+ {
+  "text": "That wasn't agreed as far as I'm aware.",
+  "intent": "disagree"
+ },
+ {
+  "text": "I think you're mistaken about who approved it.",
+  "intent": "disagree"
+ },
+ {
+  "text": "It's simply not how things happened.",
+  "intent": "disagree"
+ },
+ {
+  "text": "Sort this out now or I'll take it higher, and I won't stop there.",
+  "intent": "threat"
+ },
+ {
+  "text": "If you don't back down I will make this very difficult for you.",
+  "intent": "threat"
+ },
+ {
+  "text": "Unless the bonus is restored, I'm going to the union and then the newspapers.",
+  "intent": "threat"
+ },
+ {
+  "text": "Push me again and I'll file a formal complaint against you personally.",
+  "intent": "threat"
+ },
+ {
+  "text": "I'll quit on the spot unless this changes by tomorrow.",
+  "intent": "threat"
+ },
+ {
+  "text": "You had better reconsider, or the whole team will hear about this.",
+  "intent": "threat"
+ },
+ {
+  "text": "Fix it today or I tell the client everything.",
+  "intent": "threat"
+ },
+ {
+  "text": "Don't test me; I can make your job harder than you imagine.",
+  "intent": "threat"
+ },
+ {
+  "text": "Yes, that is fine, I accept those terms.",
+  "intent": "accept"
+ },
+ {
+  "text": "Okay, I agree to all of it.",
+  "intent": "accept"
+ },
+ {
+  "text": "That suits me well, I'm happy to go ahead.",
+  "intent": "accept"
+ },
+ {
+  "text": "I'm in agreement with the proposal as it stands.",
+  "intent": "accept"
+ },
+ {
+  "text": "Sounds reasonable, I'm on board.",
+  "intent": "accept"
+ },
+ {
+  "text": "Agreed, let's finalise it.",
+  "intent": "accept"
+ },
+ {
+  "text": "I can accept that arrangement without changes.",
+  "intent": "accept"
+ },
+ {
+  "text": "That's a deal from my side.",
+  "intent": "accept"
+ },
+ {
+  "text": "He makes comments about my appearance in front of others and I've asked him to stop.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I'm being treated worse than my colleagues because of my background, and it feels like a hostile place.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "She grabbed my wrist and pulled me back into the office when I tried to go.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "My boss texts me at night with messages that make me really uncomfortable.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "Since I raised the complaint, my hours have been cut as a kind of punishment.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "He blocked the doorway and wouldn't let me leave the room until I agreed.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I'm scared to walk to the car park when he is on shift.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "Someone keeps making jokes about my religion in the staff room.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I was told that if I spoke to HR I would regret it.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "A senior colleague keeps brushing against me and says it's accidental.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I have been called names because of my age by two coworkers.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "The way he shouts at me in front of customers is humiliating and it happens daily.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "They leave rude notes about my accent at my station.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I've been afraid to come to work since the incident with my supervisor.",
+  "intent": "harassment_claim"
+ },
+ {
+  "text": "I was told the new system would be ready by spring.",
+  "intent": "statement"
+ },
+ {
+  "text": "We were assured that the move would not affect our desks.",
+  "intent": "statement"
+ },
+ {
+  "text": "I heard the department might be restructured next year.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was informed that the review would happen in June.",
+  "intent": "statement"
+ },
+ {
+  "text": "They said my role would stay the same after the merger.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was led to believe the budget had already been approved.",
+  "intent": "statement"
+ },
+ {
+  "text": "Someone mentioned that my hours would be reviewed at some point.",
+  "intent": "statement"
+ },
+ {
+  "text": "I'd been told the training would be paid for by the company.",
+  "intent": "statement"
+ },
+ {
+  "text": "My understanding was that the deadline would be flexible.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was promised a reply by the end of the week and have not had one.",
+  "intent": "statement"
+ },
+ {
+  "text": "Management said the changes would be explained to everyone.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was told by HR that the process takes about a month.",
+  "intent": "statement"
+ },
+ {
+  "text": "The supervisor told us the audit would be quick.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was asked to cover the front desk during lunch, which is normal for us.",
+  "intent": "statement"
+ },
+ {
+  "text": "I was shown the new rota yesterday and it looks different from last month's.",
+  "intent": "statement"
+ }
+]

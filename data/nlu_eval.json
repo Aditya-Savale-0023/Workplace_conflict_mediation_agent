@@ -1,0 +1,20 @@
+[
+  {"text": "You ignored my messages and sent the data too late.", "intent": "blame", "has_commitment": false},
+  {"text": "I agree to 42 hours per week.", "intent": "accept", "has_commitment": false},
+  {"text": "I cannot accept a budget of 5800.", "intent": "refuse", "has_commitment": false},
+  {"text": "Please give me a clear priority list.", "intent": "request", "has_commitment": false},
+  {"text": "I will send the updated plan by Friday.", "intent": "promise", "has_commitment": true},
+  {"text": "I promise to share the data within 2 days.", "intent": "promise", "has_commitment": true},
+  {"text": "That's not true, I never promised that.", "intent": "disagree", "has_commitment": false},
+  {"text": "I can compromise only if the deadline moves.", "intent": "concession", "has_commitment": false},
+  {"text": "I'll take the audit task next week.", "intent": "offer", "has_commitment": true},
+  {"text": "Give me ownership or else I will resign.", "intent": "threat", "has_commitment": false},
+  {"text": "My supervisor has been harassing me and I do not feel safe.", "intent": "harassment_claim", "has_commitment": false},
+  {"text": "The report was two days late.", "intent": "statement", "has_commitment": false},
+  {"text": "That works for me, thank you.", "intent": "accept", "has_commitment": false},
+  {"text": "I propose we split the tasks between three people.", "intent": "offer", "has_commitment": false},
+  {"text": "I think the new process is confusing.", "intent": "statement", "has_commitment": false},
+  {"text": "I will review the tracker every Monday.", "intent": "promise", "has_commitment": true},
+  {"text": "No way, that is not acceptable.", "intent": "refuse", "has_commitment": false},
+  {"text": "I was told my workload would be lighter.", "intent": "statement", "has_commitment": false}
+]

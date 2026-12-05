@@ -1,0 +1,21 @@
+{
+  "_note": "What each role is trying to get, as weights that sum to 1. These are modelling choices written for this project, not measurements. A scenario may override any role with an 'objectives' block; otherwise the category entry is used, then the default. The employee and the manager weigh different things, and HR and the team representative weigh things neither party does.",
+  "defaults": {
+    "employee": {"workload": 0.30, "time_room": 0.15, "fair_share": 0.30, "voice": 0.25},
+    "manager": {"cost": 0.30, "speed": 0.20, "fair_share": 0.30, "accountability": 0.20},
+    "team_representative": {"relief": 0.35, "runway": 0.20, "ownership": 0.45},
+    "hr": {"equity": 0.35, "documentation": 0.25, "team_impact": 0.25, "exposure": 0.15}
+  },
+  "by_category": {
+    "missed_deadline": {"manager": {"cost": 0.20, "speed": 0.40, "fair_share": 0.25, "accountability": 0.15}},
+    "team_exclusion": {"employee": {"workload": 0.15, "time_room": 0.10, "fair_share": 0.25, "voice": 0.50}},
+    "resource_allocation": {"manager": {"cost": 0.45, "speed": 0.15, "fair_share": 0.25, "accountability": 0.15}},
+    "workload_distribution": {"employee": {"workload": 0.45, "time_room": 0.15, "fair_share": 0.25, "voice": 0.15}},
+    "commitment_dispute": {"employee": {"workload": 0.25, "time_room": 0.10, "fair_share": 0.25, "voice": 0.40}},
+    "project_ownership": {"employee": {"workload": 0.15, "time_room": 0.10, "fair_share": 0.30, "voice": 0.45}}
+  },
+  "reservation_base": {"stubborn": 0.62, "firm": 0.48, "flexible": 0.34},
+  "reservation_step": 0.12,
+  "team_stance": {"support_at": 0.60, "oppose_below": 0.40},
+  "hr_reject_below": 0.45
+}

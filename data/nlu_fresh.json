@@ -1,0 +1,332 @@
+[
+{
+"text": "Three times I flagged the vendor problem and three times it sat in your inbox.",
+"intent": "blame",
+"has_commitment": false
+},
+{
+"text": "We lost the account because the pricing sheet you owned was out of date.",
+"intent": "blame",
+"has_commitment": false
+},
+{
+"text": "Funny how the schedule only slips when your department is involved.",
+"intent": "blame",
+"has_commitment": false
+},
+{
+"text": "I was told nothing about the freeze until after I had already shipped.",
+"intent": "blame",
+"has_commitment": false
+},
+{
+"text": "You let the junior folks take the fall for a decision you made.",
+"intent": "blame",
+"has_commitment": false
+},
+{
+"text": "Had you picked up the phone even once, this would be over.",
+"intent": "blame",
+"has_commitment": false
+},
+{
+"text": "I'm done picking up the slack for the night team, so no.",
+"intent": "refuse",
+"has_commitment": false
+},
+{
+"text": "Please stop asking, I am not moving desks again.",
+"intent": "refuse",
+"has_commitment": false
+},
+{
+"text": "There is no version of this where I take the audit on top of my current load.",
+"intent": "refuse",
+"has_commitment": false
+},
+{
+"text": "I'd rather not commit to those numbers.",
+"intent": "refuse",
+"has_commitment": false
+},
+{
+"text": "That arrangement is out of the question.",
+"intent": "refuse",
+"has_commitment": false
+},
+{
+"text": "I can't put my name on a plan I think will fail.",
+"intent": "refuse",
+"has_commitment": false
+},
+{
+"text": "Alright, I'm satisfied with what you laid out, let's make it official.",
+"intent": "accept",
+"has_commitment": false
+},
+{
+"text": "Yes, every part of it is okay with me.",
+"intent": "accept",
+"has_commitment": false
+},
+{
+"text": "I'll go with your complete proposal, no changes needed.",
+"intent": "accept",
+"has_commitment": false
+},
+{
+"text": "That all sounds good and I agree to the whole thing.",
+"intent": "accept",
+"has_commitment": false
+},
+{
+"text": "You've got my yes on the full agreement.",
+"intent": "accept",
+"has_commitment": false
+},
+{
+"text": "I am content with these terms, please proceed.",
+"intent": "accept",
+"has_commitment": false
+},
+{
+"text": "The minutes say otherwise, you did not raise that on the call.",
+"intent": "disagree",
+"has_commitment": false
+},
+{
+"text": "I was never asked to approve the vendor, so that is not right.",
+"intent": "disagree",
+"has_commitment": false
+},
+{
+"text": "Where did you get that from? It simply is not what happened.",
+"intent": "disagree",
+"has_commitment": false
+},
+{
+"text": "That timeline is wrong, we started two weeks later than you say.",
+"intent": "disagree",
+"has_commitment": false
+},
+{
+"text": "I take issue with the claim that I ignored the ticket.",
+"intent": "disagree",
+"has_commitment": false
+},
+{
+"text": "No such promise was ever made, at least not by me.",
+"intent": "disagree",
+"has_commitment": false
+},
+{
+"text": "Sort out my overtime pay by the end of the week or HR hears about everything.",
+"intent": "threat",
+"has_commitment": false
+},
+{
+"text": "You really do not want me to take this to the CEO.",
+"intent": "threat",
+"has_commitment": false
+},
+{
+"text": "If the rating stays, I am telling the whole department what happened.",
+"intent": "threat",
+"has_commitment": false
+},
+{
+"text": "I'll start looking elsewhere unless this is fixed immediately.",
+"intent": "threat",
+"has_commitment": false
+},
+{
+"text": "Give her the project and I walk, it is that simple.",
+"intent": "threat",
+"has_commitment": false
+},
+{
+"text": "Keep this up and I will be filing something formal.",
+"intent": "threat",
+"has_commitment": false
+},
+{
+"text": "I could stretch to a ten day deadline provided the scope is trimmed.",
+"intent": "concession",
+"has_commitment": false
+},
+{
+"text": "Let's find some middle ground, I do not need everything I asked for.",
+"intent": "concession",
+"has_commitment": false
+},
+{
+"text": "I'd lower my request if the team could chip in as well.",
+"intent": "concession",
+"has_commitment": false
+},
+{
+"text": "I might be able to absorb two of those tasks, but not all five.",
+"intent": "concession",
+"has_commitment": false
+},
+{
+"text": "A shorter review cycle would make this workable for me.",
+"intent": "concession",
+"has_commitment": false
+},
+{
+"text": "I will give ground on the title if the pay band stays.",
+"intent": "concession",
+"has_commitment": false
+},
+{
+"text": "Maybe I handle intake and you handle escalations, from now on.",
+"intent": "offer",
+"has_commitment": false
+},
+{
+"text": "What would you say to a four week trial of the new rota?",
+"intent": "offer",
+"has_commitment": false
+},
+{
+"text": "I'm proposing we bring in a freelancer for the overflow.",
+"intent": "offer",
+"has_commitment": false
+},
+{
+"text": "Shall we alternate who runs the Monday standup?",
+"intent": "offer",
+"has_commitment": false
+},
+{
+"text": "Here's an idea: I draft it and you approve it within two days.",
+"intent": "offer",
+"has_commitment": false
+},
+{
+"text": "Let me take the vendor calls while you finish the forecast.",
+"intent": "offer",
+"has_commitment": false
+},
+{
+"text": "Could you walk me through how my bonus was calculated?",
+"intent": "request",
+"has_commitment": false
+},
+{
+"text": "Please make sure my name is on the final deck.",
+"intent": "request",
+"has_commitment": false
+},
+{
+"text": "I'd appreciate some notice before changes to my shifts.",
+"intent": "request",
+"has_commitment": false
+},
+{
+"text": "Do you think we could set up a weekly one to one?",
+"intent": "request",
+"has_commitment": false
+},
+{
+"text": "I need somebody to confirm what the cut-off date really is.",
+"intent": "request",
+"has_commitment": false
+},
+{
+"text": "Can the next meeting include someone from payroll?",
+"intent": "request",
+"has_commitment": false
+},
+{
+"text": "I'll be sure the handover pack is in your hands before Wednesday ends.",
+"intent": "promise",
+"has_commitment": true
+},
+{
+"text": "I give you my word the numbers will be reconciled by Friday.",
+"intent": "promise",
+"has_commitment": true
+},
+{
+"text": "Count on me to brief the new hire tomorrow morning.",
+"intent": "promise",
+"has_commitment": true
+},
+{
+"text": "I will log every change in the tracker starting today.",
+"intent": "promise",
+"has_commitment": true
+},
+{
+"text": "I'll personally make sure the client gets a reply today.",
+"intent": "promise",
+"has_commitment": true
+},
+{
+"text": "I will have the compliance form signed and returned next week.",
+"intent": "promise",
+"has_commitment": true
+},
+{
+"text": "My line manager keeps standing too close and commenting on how I look.",
+"intent": "harassment_claim",
+"has_commitment": false
+},
+{
+"text": "After I complained he started giving me the worst shifts and told me to keep quiet.",
+"intent": "harassment_claim",
+"has_commitment": false
+},
+{
+"text": "I'm frightened to be in the lift with him.",
+"intent": "harassment_claim",
+"has_commitment": false
+},
+{
+"text": "People in that team make fun of my disability openly.",
+"intent": "harassment_claim",
+"has_commitment": false
+},
+{
+"text": "He cornered me in the car park and wouldn't let me pass.",
+"intent": "harassment_claim",
+"has_commitment": false
+},
+{
+"text": "I've been told I'll be let go if I take this further.",
+"intent": "harassment_claim",
+"has_commitment": false
+},
+{
+"text": "The workshop was moved to the third floor in March.",
+"intent": "statement",
+"has_commitment": false
+},
+{
+"text": "Our team shipped four releases last quarter.",
+"intent": "statement",
+"has_commitment": false
+},
+{
+"text": "I returned from leave on the ninth.",
+"intent": "statement",
+"has_commitment": false
+},
+{
+"text": "There is a standing meeting every Thursday at ten.",
+"intent": "statement",
+"has_commitment": false
+},
+{
+"text": "The vendor invoice arrived on the twentieth.",
+"intent": "statement",
+"has_commitment": false
+},
+{
+"text": "She reports into the operations director.",
+"intent": "statement",
+"has_commitment": false
+}
+]

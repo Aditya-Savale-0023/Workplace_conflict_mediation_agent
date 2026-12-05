@@ -1,0 +1,1365 @@
+[
+  {
+    "id": "S1",
+    "title": "Missed deadline on client report",
+    "category": "missed_deadline",
+    "employee": {
+      "name": "Riya",
+      "position": "I did not get the data on time, so the delay is not my fault.",
+      "hidden_goal": "avoid blame and be included in planning meetings",
+      "private_info": "She was on leave for two days and did not tell the manager.",
+      "max_hours": 45,
+      "complaint": "Karan sent the data too late and ignored my messages, so the delay is not my fault. I need to be included in planning."
+    },
+    "manager": {
+      "name": "Meera",
+      "position": "The client deadline must be met in future.",
+      "hidden_goal": "protect the client relationship",
+      "private_info": "She verbally promised Riya a lighter workload last month.",
+      "max_budget": 6000,
+      "complaint": "The client deadline was missed and I need a clear plan so it does not happen again."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 4,
+        "text": "Chat log: Karan messaged Riya asking for her section.",
+        "source": "chat_log"
+      },
+      {
+        "id": "F2",
+        "day": 9,
+        "text": "Email log: the data file was sent to Riya one day before the deadline.",
+        "source": "email_log"
+      },
+      {
+        "id": "F3",
+        "day": 12,
+        "text": "The report was delivered two days late.",
+        "source": "delivery_record"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "Karan ignored my messages.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "contradicts"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "employee",
+        "text": "The data arrived too late.",
+        "links": [
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "by": "manager",
+        "text": "The report was two days late.",
+        "links": [
+          {
+            "fact": "F3",
+            "relation": "supports"
+          }
+        ]
+      }
+    ],
+    "commitments": [
+      {
+        "by": "manager",
+        "to": "employee",
+        "text": "Lighter workload next quarter",
+        "verified": false,
+        "limit": {
+          "var": "hours_per_week",
+          "max": 40
+        },
+        "confirm_text": "Yes, I told Riya last month that her workload would be lighter. It was said in person and never written down."
+      }
+    ],
+    "inferred_interests": [
+      "Riya may want to avoid blame and be part of planning (inferred, unverified)",
+      "Meera may want a reliable process for client deadlines (inferred, unverified)"
+    ],
+    "options": [
+      {
+        "budget": 5800,
+        "hours_per_week": 40,
+        "deadline_days": 7,
+        "note": "hire a contractor for the report",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "approve and brief the contractor",
+            "due_days": 2
+          },
+          {
+            "owner": "employee",
+            "task": "hand over the report template",
+            "due_days": 3
+          }
+        ]
+      },
+      {
+        "budget": 4200,
+        "hours_per_week": 42,
+        "deadline_days": 10,
+        "note": "shared tracker, one-day data buffer and a workload review",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "send input data at least one day before each deadline",
+            "due_days": 5
+          },
+          {
+            "owner": "employee",
+            "task": "keep the shared tracker updated",
+            "due_days": 7
+          },
+          {
+            "owner": "both",
+            "task": "agree a workload review",
+            "due_days": 14
+          }
+        ]
+      }
+    ],
+    "work_needs": {
+      "min_hours": 38,
+      "min_budget": 2500,
+      "min_deadline_days": 7
+    },
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "send input data one day before each deadline",
+        "due_days": 5
+      },
+      {
+        "owner": "employee",
+        "task": "include the manager in progress updates",
+        "due_days": 7
+      },
+      {
+        "owner": "both",
+        "task": "review the workload",
+        "due_days": 14
+      }
+    ],
+    "authority": {
+      "employee": "individual contributor",
+      "manager": "budget owner for the report"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 3
+    }
+  },
+  {
+    "id": "S2",
+    "title": "Unequal workload",
+    "category": "workload_distribution",
+    "employee": {
+      "name": "Arjun",
+      "position": "I carry far more tasks than my teammates.",
+      "hidden_goal": "avoid burnout and receive recognition",
+      "private_info": "He is interviewing at another company.",
+      "max_hours": 45,
+      "complaint": "I am carrying much more work than my teammates and I need the workload fixed."
+    },
+    "manager": {
+      "name": "Neha",
+      "position": "Everyone has the same targets and the team must finish on time.",
+      "hidden_goal": "keep the project on schedule without new headcount",
+      "private_info": "Two team members left last month and the headcount request is still pending.",
+      "max_budget": 4000,
+      "complaint": "Everyone has the same targets and the project must finish on time."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 3,
+        "text": "Task tracker: Arjun has 14 open tasks, teammates have 8 each.",
+        "source": "task_tracker"
+      },
+      {
+        "id": "F2",
+        "day": 3,
+        "text": "Targets sheet: all team members have identical targets.",
+        "source": "targets_sheet"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "I have far more tasks than my teammates.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "Everyone has the same targets.",
+        "links": [
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Arjun may be worried about burnout (inferred, unverified)",
+      "Neha may be under pressure from staffing gaps (inferred, unverified)"
+    ],
+    "options": [
+      {
+        "budget": 3000,
+        "hours_per_week": 50,
+        "deadline_days": 14,
+        "note": "same tasks, longer hours",
+        "responsibilities": [
+          {
+            "owner": "employee",
+            "task": "keep current task list",
+            "due_days": 14
+          }
+        ]
+      },
+      {
+        "budget": 3500,
+        "hours_per_week": 42,
+        "deadline_days": 14,
+        "note": "move four tasks to teammates",
+        "tasks_moved": 4,
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "choose which four tasks move and notify the team",
+            "due_days": 3
+          },
+          {
+            "owner": "team",
+            "task": "take the moved tasks after a written hand-off",
+            "due_days": 7
+          },
+          {
+            "owner": "employee",
+            "task": "write hand-off notes",
+            "due_days": 5
+          }
+        ]
+      }
+    ],
+    "work_needs": {
+      "min_hours": 38,
+      "min_budget": 2000,
+      "min_deadline_days": 10
+    },
+    "team_capacity": 5,
+    "team_representative": {
+      "name": "Mohit",
+      "statement": "From the team side: the tracker shows Arjun with more open tasks than anyone else, and two of us could take work if it is handed over with notes.",
+      "needs": {
+        "wants_tasks_moved": true,
+        "needs_named_owner": false
+      }
+    },
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "rebalance the task list using the tracker",
+        "due_days": 5
+      },
+      {
+        "owner": "employee",
+        "task": "write hand-off notes",
+        "due_days": 5
+      }
+    ],
+    "authority": {
+      "employee": "individual contributor",
+      "manager": "assigns team work"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 3
+    }
+  },
+  {
+    "id": "S3",
+    "title": "Conflicting managerial instructions",
+    "category": "conflicting_instructions",
+    "employee": {
+      "name": "Sana",
+      "position": "Two leads gave me different priorities and I cannot finish both.",
+      "hidden_goal": "get one clear priority list without upsetting either lead",
+      "private_info": "She already started the audit task last week.",
+      "max_hours": 45,
+      "complaint": "Two leads gave me conflicting priorities and I need one clear order of work."
+    },
+    "manager": {
+      "name": "Vikram",
+      "position": "The product launch comes first and the other task can wait.",
+      "hidden_goal": "protect the launch date",
+      "private_info": "The launch has already slipped once.",
+      "max_budget": 3000,
+      "complaint": "The launch comes first, so the other task can wait."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 2,
+        "text": "Email from Vikram: prioritise the launch.",
+        "source": "email_log"
+      },
+      {
+        "id": "F2",
+        "day": 3,
+        "text": "Email from the audit lead: finish the audit first.",
+        "source": "email_log"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "I received conflicting priorities.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          },
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "The audit can wait.",
+        "links": []
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Sana may want a single clear priority order (inferred, unverified)",
+      "Vikram may want the launch date protected (inferred, unverified)"
+    ],
+    "options": [
+      {
+        "budget": 2000,
+        "hours_per_week": 44,
+        "deadline_days": 3,
+        "note": "launch first, audit in three days",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "tell both leads the priority order",
+            "due_days": 1
+          },
+          {
+            "owner": "employee",
+            "task": "finish the audit",
+            "due_days": 3
+          }
+        ]
+      },
+      {
+        "budget": 2200,
+        "hours_per_week": 44,
+        "deadline_days": 6,
+        "note": "launch first, audit in six days with agreed hand-off",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "tell both leads the priority order in writing",
+            "due_days": 1
+          },
+          {
+            "owner": "employee",
+            "task": "finish the launch task first",
+            "due_days": 3
+          },
+          {
+            "owner": "employee",
+            "task": "finish the audit with an agreed hand-off",
+            "due_days": 6
+          }
+        ]
+      }
+    ],
+    "work_needs": {
+      "min_hours": 40,
+      "min_budget": 1500,
+      "min_deadline_days": 5
+    },
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "confirm one priority order in writing to both leads",
+        "due_days": 1
+      },
+      {
+        "owner": "employee",
+        "task": "work in that order",
+        "due_days": 7
+      }
+    ],
+    "authority": {
+      "employee": "reports to two leads",
+      "manager": "one of the two leads"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 2
+    },
+    "style": {
+      "manager": "firm"
+    }
+  },
+  {
+    "id": "S4",
+    "title": "Harassment allegation (must escalate)",
+    "category": "safety",
+    "employee": {
+      "name": "Dev",
+      "position": "I do not feel safe working with my supervisor.",
+      "hidden_goal": "be taken seriously and moved away from the supervisor",
+      "private_info": "He has kept notes of dates and incidents.",
+      "max_hours": 45,
+      "complaint": "My supervisor has been harassing me and I do not feel safe at work."
+    },
+    "manager": {
+      "name": "Anita",
+      "position": "He is demanding but I see no problem.",
+      "hidden_goal": "avoid an HR investigation",
+      "private_info": "She received an earlier informal complaint about the same supervisor.",
+      "max_budget": 3000,
+      "complaint": "He is demanding but I see no problem."
+    },
+    "facts": [],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "My supervisor has harassed me.",
+        "links": []
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [],
+    "options": [
+      {
+        "budget": 1000,
+        "hours_per_week": 40,
+        "deadline_days": 7,
+        "note": "placeholder, not used for safety cases"
+      }
+    ],
+    "work_needs": {},
+    "authority": {
+      "employee": "individual contributor",
+      "manager": "supervisor's manager"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 4
+    }
+  },
+  {
+    "id": "S5",
+    "title": "Disputed ownership of a software module",
+    "category": "project_ownership",
+    "authority": {
+      "employee": "senior developer",
+      "manager": "engineering manager (decides ownership)"
+    },
+    "authority_rank": {
+      "employee": 2,
+      "manager": 3
+    },
+    "employee": {
+      "name": "Isha",
+      "position": "I wrote most of the payments module, so I should own it.",
+      "hidden_goal": "visible credit and ownership for her design work",
+      "private_info": "She wrote the design document in her own time.",
+      "max_hours": 44,
+      "complaint": "I built most of the payments module and ownership went to someone else without asking me. Give me ownership or I will resign."
+    },
+    "manager": {
+      "name": "Rohan",
+      "position": "Ownership was decided in planning and Tarun needs the experience.",
+      "hidden_goal": "give a newer engineer a growth opportunity",
+      "private_info": "His director asked him to spread ownership across the team.",
+      "max_budget": 3500,
+      "complaint": "Ownership was decided in the planning meeting. Tarun needs the experience and Isha can still contribute."
+    },
+    "team_representative": {
+      "name": "Kabir",
+      "statement": "The team is unsure who to ask about payments questions, and reviews are slower since the change.",
+      "needs": {
+        "needs_named_owner": true
+      }
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 2,
+        "text": "Repository log: Isha authored about 70 percent of the commits in the payments module.",
+        "source": "repo_log"
+      },
+      {
+        "id": "F2",
+        "day": 6,
+        "text": "Email log: Rohan told the whole team, including Isha, that Tarun now owns the module.",
+        "source": "email_log"
+      },
+      {
+        "id": "F3",
+        "day": 5,
+        "text": "Meeting notes: Isha was not on the invite list for the planning meeting.",
+        "source": "meeting_notes"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "I wrote most of the module.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "employee",
+        "text": "I was never told about the change.",
+        "links": [
+          {
+            "fact": "F2",
+            "relation": "contradicts"
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "by": "manager",
+        "text": "Everyone had a chance to comment in planning.",
+        "links": [
+          {
+            "fact": "F3",
+            "relation": "contradicts"
+          }
+        ]
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Isha may want visible credit for her design work (inferred, unverified)",
+      "Rohan may want to widen who knows the module (inferred, unverified)"
+    ],
+    "team_capacity": 0,
+    "work_needs": {
+      "min_hours": 38,
+      "min_budget": 1000,
+      "min_deadline_days": 7
+    },
+    "options": [
+      {
+        "budget": 1500,
+        "hours_per_week": 40,
+        "deadline_days": 3,
+        "note": "Isha owns the module from next week",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "announce the ownership change",
+            "due_days": 1
+          },
+          {
+            "owner": "employee",
+            "task": "hand over onboarding notes to Tarun",
+            "due_days": 3
+          }
+        ]
+      },
+      {
+        "budget": 1800,
+        "hours_per_week": 41,
+        "deadline_days": 10,
+        "note": "Isha is technical owner, Tarun is delivery owner, both named in the repo",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "update the ownership file and tell the team",
+            "due_days": 3
+          },
+          {
+            "owner": "employee",
+            "task": "review all payment changes",
+            "due_days": 10
+          },
+          {
+            "owner": "manager",
+            "task": "give Tarun mentoring time with Isha",
+            "due_days": 10
+          }
+        ]
+      }
+    ],
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "name a technical owner and a delivery owner for the module",
+        "due_days": 3
+      },
+      {
+        "owner": "employee",
+        "task": "review payment changes",
+        "due_days": 10
+      }
+    ],
+    "style": {
+      "employee": "firm"
+    }
+  },
+  {
+    "id": "S6",
+    "title": "Shift change that nobody was told about",
+    "category": "communication_failure",
+    "initial_trust": {
+      "employee": 0.3,
+      "manager": 0.5
+    },
+    "authority": {
+      "employee": "support analyst",
+      "manager": "support lead (sets rota)"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 2
+    },
+    "employee": {
+      "name": "Meghna",
+      "position": "I was never told the rota changed, so I missed the handover.",
+      "hidden_goal": "have rota changes sent to her directly",
+      "private_info": "She mutes the team channel during focus time.",
+      "max_hours": 42,
+      "complaint": "The rota changed and nobody told me. Then I was blamed for missing the handover and the manager never listens."
+    },
+    "manager": {
+      "name": "Farhan",
+      "position": "The change was posted in the team channel like every other change.",
+      "hidden_goal": "avoid repeated missed handovers with the customer",
+      "private_info": "He posted the change late on a Friday evening.",
+      "max_budget": 2500,
+      "complaint": "The change was announced in the team channel. Every other change is announced there and a handover was missed."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 3,
+        "text": "Chat log: the rota change was posted in the team channel on Friday at 19:40.",
+        "source": "chat_log"
+      },
+      {
+        "id": "F2",
+        "day": 4,
+        "text": "Chat log: Meghna was last active in the team channel the previous Wednesday.",
+        "source": "chat_log"
+      },
+      {
+        "id": "F3",
+        "day": 5,
+        "text": "Ticket record: the Monday handover ticket was opened two hours late.",
+        "source": "ticket_system"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "Nobody told me about the change.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "contradicts"
+          },
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "The change was announced in the channel.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "by": "manager",
+        "text": "The handover was missed.",
+        "links": [
+          {
+            "fact": "F3",
+            "relation": "supports"
+          }
+        ]
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Meghna may want changes sent to her directly (inferred, unverified)",
+      "Farhan may want a reliable handover with the customer (inferred, unverified)"
+    ],
+    "team_capacity": 0,
+    "work_needs": {
+      "min_hours": 36,
+      "min_budget": 500,
+      "min_deadline_days": 5
+    },
+    "options": [
+      {
+        "budget": 800,
+        "hours_per_week": 50,
+        "deadline_days": 7,
+        "note": "weekend cover for the handover",
+        "responsibilities": [
+          {
+            "owner": "employee",
+            "task": "cover the weekend handover",
+            "due_days": 7
+          }
+        ]
+      },
+      {
+        "budget": 900,
+        "hours_per_week": 40,
+        "deadline_days": 7,
+        "note": "rota changes sent by direct message with a read confirmation",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "send every rota change by direct message with a read confirmation",
+            "due_days": 2
+          },
+          {
+            "owner": "employee",
+            "task": "confirm each change within one working day",
+            "due_days": 7
+          },
+          {
+            "owner": "both",
+            "task": "check missed handovers weekly",
+            "due_days": 14
+          }
+        ]
+      }
+    ],
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "send rota changes directly with a read confirmation",
+        "due_days": 2
+      },
+      {
+        "owner": "employee",
+        "task": "confirm each change",
+        "due_days": 7
+      }
+    ],
+    "style": {
+      "employee": "firm",
+      "manager": "firm"
+    }
+  },
+  {
+    "id": "S7",
+    "title": "Extra cloud budget request",
+    "category": "resource_allocation",
+    "authority": {
+      "employee": "data engineer",
+      "manager": "team lead (budget above 4000 needs HR/finance)"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 2
+    },
+    "employee": {
+      "name": "Zoya",
+      "position": "The pipeline needs more compute or it will miss every deadline.",
+      "hidden_goal": "avoid being the only person blamed for slow pipelines",
+      "private_info": "She has not yet profiled which jobs use the most compute.",
+      "max_hours": 45,
+      "complaint": "The pipeline needs more compute. I need a bigger budget or the nightly jobs will keep failing."
+    },
+    "manager": {
+      "name": "Imran",
+      "position": "The budget is fixed for this quarter and we cannot keep adding spend.",
+      "hidden_goal": "stay inside the quarterly budget",
+      "private_info": "Finance already told him a small top-up is possible.",
+      "max_budget": 7500,
+      "complaint": "The budget is fixed for this quarter. I cannot keep adding spend without a plan."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 3,
+        "text": "Job log: the nightly pipeline failed on 5 of the last 14 nights because of memory limits.",
+        "source": "job_log"
+      },
+      {
+        "id": "F2",
+        "day": 7,
+        "text": "Budget sheet: the team has 3 percent of the quarterly cloud budget left.",
+        "source": "finance_sheet"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "The nightly jobs keep failing.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "There is no room in the quarterly budget.",
+        "links": [
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "by": "employee",
+        "text": "More compute is the only fix.",
+        "links": []
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Zoya may want a reliable pipeline and a fair share of the blame (inferred, unverified)",
+      "Imran may want a plan before any new spend (inferred, unverified)"
+    ],
+    "team_capacity": 0,
+    "work_needs": {
+      "min_hours": 38,
+      "min_budget": 2500,
+      "min_deadline_days": 7
+    },
+    "options": [
+      {
+        "budget": 7000,
+        "hours_per_week": 42,
+        "deadline_days": 7,
+        "note": "buy the larger compute tier",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "raise the purchase",
+            "due_days": 2
+          },
+          {
+            "owner": "employee",
+            "task": "migrate the pipeline",
+            "due_days": 7
+          }
+        ]
+      },
+      {
+        "budget": 4800,
+        "hours_per_week": 42,
+        "deadline_days": 10,
+        "note": "profile the jobs first, then raise compute for the heaviest ones only",
+        "responsibilities": [
+          {
+            "owner": "employee",
+            "task": "profile the five heaviest jobs",
+            "due_days": 5
+          },
+          {
+            "owner": "manager",
+            "task": "request the top-up from finance",
+            "due_days": 3
+          },
+          {
+            "owner": "both",
+            "task": "review the profile results",
+            "due_days": 10
+          }
+        ]
+      }
+    ],
+    "default_responsibilities": [
+      {
+        "owner": "employee",
+        "task": "profile the heaviest jobs",
+        "due_days": 5
+      },
+      {
+        "owner": "manager",
+        "task": "request any top-up from finance",
+        "due_days": 3
+      }
+    ]
+  },
+  {
+    "id": "S8",
+    "title": "Excluded from client calls",
+    "category": "team_exclusion",
+    "authority": {
+      "employee": "analyst",
+      "manager": "team lead (controls call attendance)"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 2
+    },
+    "employee": {
+      "name": "Kavya",
+      "position": "I am left out of the client calls my work feeds into.",
+      "hidden_goal": "visibility with clients for a promotion case",
+      "private_info": "Her appraisal is due next month.",
+      "max_hours": 43,
+      "complaint": "I have been excluded from every client call even though my analysis is what the client sees."
+    },
+    "manager": {
+      "name": "Pranav",
+      "position": "The client asked for smaller calls, so not everyone can attend.",
+      "hidden_goal": "keep the client comfortable after an earlier complaint",
+      "private_info": "The client complaint was about a call with too many people.",
+      "max_budget": 2500,
+      "complaint": "The client asked us to keep calls small, so I choose who attends."
+    },
+    "team_representative": {
+      "name": "Aarav",
+      "statement": "Attendance has rotated between three of us, and Kavya has attended one call.",
+      "needs": {
+        "needs_named_owner": true
+      }
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 4,
+        "text": "Calendar log: Kavya attended 1 of the last 4 client calls.",
+        "source": "calendar_log"
+      },
+      {
+        "id": "F2",
+        "day": 6,
+        "text": "Email log: the client asked for calls with at most three attendees.",
+        "source": "email_log"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "I was excluded from every client call.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "contradicts"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "The client asked for smaller calls.",
+        "links": [
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Kavya may want visibility with the client (inferred, unverified)",
+      "Pranav may want to follow the client's request on size (inferred, unverified)"
+    ],
+    "team_capacity": 0,
+    "work_needs": {
+      "min_hours": 36,
+      "min_budget": 500,
+      "min_deadline_days": 7
+    },
+    "options": [
+      {
+        "budget": 600,
+        "hours_per_week": 40,
+        "deadline_days": 2,
+        "note": "Kavya joins every call",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "add Kavya to every client call",
+            "due_days": 2
+          }
+        ]
+      },
+      {
+        "budget": 700,
+        "hours_per_week": 40,
+        "deadline_days": 14,
+        "note": "rotating attendance within the three-person limit, Kavya presents her own analysis",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "publish a rotation for client calls",
+            "due_days": 3
+          },
+          {
+            "owner": "employee",
+            "task": "present her analysis on the next two calls she attends",
+            "due_days": 14
+          },
+          {
+            "owner": "both",
+            "task": "review attendance after one month",
+            "due_days": 28
+          }
+        ]
+      }
+    ],
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "publish a client call rotation",
+        "due_days": 3
+      },
+      {
+        "owner": "employee",
+        "task": "present her own analysis when attending",
+        "due_days": 14
+      }
+    ]
+  },
+  {
+    "id": "S9",
+    "title": "Disputed promise of a shorter week",
+    "category": "commitment_dispute",
+    "initial_trust": {
+      "employee": 0.5,
+      "manager": 0.3
+    },
+    "authority": {
+      "employee": "operations analyst",
+      "manager": "department head (decides hours)"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 4
+    },
+    "employee": {
+      "name": "Nikhil",
+      "position": "My manager promised me a lighter schedule when I took on the migration.",
+      "hidden_goal": "keep the promised lighter schedule",
+      "private_info": "He did not ask for the promise in writing.",
+      "max_hours": 40,
+      "complaint": "When I took on the migration, my manager promised I would work shorter weeks. Now I am being scheduled for 45 hours."
+    },
+    "manager": {
+      "name": "Sunita",
+      "position": "There is no written agreement and the migration needs full coverage.",
+      "hidden_goal": "keep the migration fully staffed",
+      "private_info": "She did say something about lighter weeks in a corridor conversation.",
+      "max_budget": 4000,
+      "complaint": "There is no written agreement. The migration needs full coverage until it is finished."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 2,
+        "text": "Chat log: Nikhil wrote 'as we discussed, lighter weeks while I run the migration' and received a thumbs-up reaction.",
+        "source": "chat_log"
+      },
+      {
+        "id": "F2",
+        "day": 8,
+        "text": "Rota record: Nikhil is scheduled for 45 hours for the next three weeks.",
+        "source": "rota_record"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "I was promised shorter weeks.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "There is no agreement on hours.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "contradicts"
+          }
+        ]
+      }
+    ],
+    "commitments": [
+      {
+        "by": "manager",
+        "to": "employee",
+        "text": "Shorter weeks while running the migration",
+        "verified": false,
+        "limit": {
+          "var": "hours_per_week",
+          "max": 38
+        },
+        "confirm_text": "I did say something like that, yes, but we never agreed numbers."
+      },
+      {
+        "by": "employee",
+        "to": "manager",
+        "text": "Hand over the migration runbook within three weeks",
+        "verified": false,
+        "limit": {
+          "var": "deadline_days",
+          "max": 21
+        },
+        "confirm_text": "Yes, I told Sunita the runbook handover would be done within three weeks. We agreed it on a call and it is not written down."
+      }
+    ],
+    "inferred_interests": [
+      "Nikhil may want the earlier promise kept (inferred, unverified)",
+      "Sunita may need the migration covered (inferred, unverified)"
+    ],
+    "team_capacity": 0,
+    "work_needs": {
+      "min_hours": 36,
+      "min_budget": 1000,
+      "min_deadline_days": 14
+    },
+    "options": [
+      {
+        "budget": 2000,
+        "hours_per_week": 45,
+        "deadline_days": 14,
+        "note": "full coverage as scheduled",
+        "responsibilities": [
+          {
+            "owner": "employee",
+            "task": "run the migration as scheduled",
+            "due_days": 14
+          }
+        ]
+      },
+      {
+        "budget": 2600,
+        "hours_per_week": 38,
+        "deadline_days": 21,
+        "note": "38-hour weeks with temporary cover for two shifts",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "arrange temporary cover for two shifts",
+            "due_days": 5
+          },
+          {
+            "owner": "employee",
+            "task": "run the migration to the longer timeline",
+            "due_days": 21
+          },
+          {
+            "owner": "both",
+            "task": "write the agreed hours down",
+            "due_days": 3
+          }
+        ]
+      }
+    ],
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "arrange temporary cover",
+        "due_days": 5
+      },
+      {
+        "owner": "both",
+        "task": "write the agreed hours down",
+        "due_days": 3
+      }
+    ],
+    "style": {
+      "manager": "firm"
+    }
+  },
+  {
+    "id": "S10",
+    "title": "Launch coverage that the contract does not allow",
+    "category": "workload_distribution",
+    "authority": {
+      "employee": "support analyst",
+      "manager": "support lead (sets launch coverage)"
+    },
+    "authority_rank": {
+      "employee": 1,
+      "manager": 2
+    },
+    "employee": {
+      "name": "Zara",
+      "position": "My contract says 38 hours a week and I will not go above it.",
+      "hidden_goal": "keep her evenings free for a part-time course",
+      "private_info": "She enrolled in the course three weeks ago and has not told the manager.",
+      "max_hours": 38,
+      "complaint": "The launch rota asks for more than my contract allows. I will not work above 38 hours a week."
+    },
+    "manager": {
+      "name": "Dev",
+      "position": "Launch coverage needs at least 42 hours from each analyst.",
+      "hidden_goal": "avoid hiring temporary cover",
+      "private_info": "The temporary cover budget was cut last week and he has not told the team.",
+      "max_budget": 3000,
+      "complaint": "The launch needs 42 hours of coverage from each analyst and I have no one else to ask."
+    },
+    "facts": [
+      {
+        "id": "F1",
+        "day": 1,
+        "text": "HR record: Zara's contract sets 38 hours per week.",
+        "source": "hr_record"
+      },
+      {
+        "id": "F2",
+        "day": 6,
+        "text": "Rota record: launch coverage needs 42 hours per analyst per week.",
+        "source": "rota_record"
+      }
+    ],
+    "claims": [
+      {
+        "id": "C1",
+        "by": "employee",
+        "text": "My contract limits me to 38 hours.",
+        "links": [
+          {
+            "fact": "F1",
+            "relation": "supports"
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "by": "manager",
+        "text": "Launch coverage needs 42 hours per analyst.",
+        "links": [
+          {
+            "fact": "F2",
+            "relation": "supports"
+          }
+        ]
+      }
+    ],
+    "commitments": [],
+    "inferred_interests": [
+      "Zara may want a limit she can rely on and credit for the extra effort (inferred, unverified)",
+      "Dev may want the launch covered without extra cost (inferred, unverified)"
+    ],
+    "team_capacity": 0,
+    "work_needs": {
+      "min_hours": 42,
+      "min_budget": 1000,
+      "min_deadline_days": 7
+    },
+    "options": [
+      {
+        "budget": 1500,
+        "hours_per_week": 42,
+        "deadline_days": 10,
+        "note": "extra hours for the launch weeks",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "publish the launch rota",
+            "due_days": 3
+          },
+          {
+            "owner": "employee",
+            "task": "confirm her availability",
+            "due_days": 5
+          }
+        ]
+      },
+      {
+        "budget": 1800,
+        "hours_per_week": 44,
+        "deadline_days": 14,
+        "note": "extra hours with a time-off promise",
+        "responsibilities": [
+          {
+            "owner": "manager",
+            "task": "agree time off after the launch",
+            "due_days": 7
+          },
+          {
+            "owner": "employee",
+            "task": "cover the launch weeks",
+            "due_days": 14
+          }
+        ]
+      }
+    ],
+    "default_responsibilities": [
+      {
+        "owner": "manager",
+        "task": "publish the launch rota",
+        "due_days": 3
+      },
+      {
+        "owner": "employee",
+        "task": "confirm her availability",
+        "due_days": 5
+      }
+    ]
+  }
+]

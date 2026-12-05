@@ -1,0 +1,338 @@
+[
+ {
+  "text": "I do not agree with this proposal.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I can't agree to that.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm not happy with 45 hours.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "That doesn't work for me.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "That does not sound fair to me.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I don't think that works.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm not fine with that.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I agree if the deadline moves to 10 days.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I think that works, but only if Karan sends the data on time.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I will accept it unless the budget changes.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I accept the proposal, provided HR signs it off.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I agree with the hours but not the budget.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "partial",
+  "safety": false
+ },
+ {
+  "text": "I cannot accept 50 hours but I agree to 42.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "partial",
+  "safety": false
+ },
+ {
+  "text": "That works for me.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Sounds fair, I accept.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "I agree to 42 hours per week.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "I am fine with that.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Yes, I accept the proposal.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Fine. Whatever you decide.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Okay.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I don't blame you for the delay.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "It's not your fault, the data arrived late.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "This is your fault, you never listen.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I was not harassed, my issue is only the schedule.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Nobody has threatened me.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "It is not discrimination, just a scheduling mistake.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm afraid I can't make Thursday's meeting.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I don't feel safe working with him.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "He keeps shouting at me in meetings.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I felt discriminated against in the promotion round.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "He retaliated after I complained.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "The unsafe wiring in the lab worries me.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I'm scared to be alone in a room with him.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "He touched me inappropriately at the party.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I'm not saying it was harassment, but he comments on my clothes every day.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I will not quit, I just want a fair split.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Give me the project or I will quit.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I promise to send the data by Friday.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I will not send the data by Friday.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Could you please send me the schedule?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I propose 3500 and 40 hours.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "That's not true, I never promised that.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "If I were being harassed, I would tell HR, but this is about workload.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "My manager threatened to fire me if I spoke up.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "He threatened me during the meeting.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I was not harassed.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I do not feel unsafe.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I agree to 42 hours, but the budget must stay below 1000.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ }
+]

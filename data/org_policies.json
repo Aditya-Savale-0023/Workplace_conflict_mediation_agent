@@ -1,0 +1,9 @@
+{
+  "max_budget": 5000,
+  "max_hours_per_week": 45,
+  "min_deadline_days": 5,
+  "approval_required_above_budget": 4000,
+  "require_hr_approval_for_safety_cases": true,
+  "cost_per_moved_task": 300,
+  "hr_oversight_rank_gap": 3
+}

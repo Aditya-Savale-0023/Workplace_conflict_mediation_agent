@@ -1,0 +1,843 @@
+[
+ {
+  "text": "It would really help if the Friday sign-offs were shared out between us.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I was wondering whether someone could look at the rota again before it goes out.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Any chance the ward handover notes could be typed up rather than handwritten?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Would it be possible to see the call-volume numbers before we decide?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'd appreciate a written summary of what the customer actually complained about.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Could we pause here and have the regional lead join us?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "It might be useful to hear from the warehouse team before going further.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Please can I get the Q3 targets in an email instead of a hallway chat?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Do you think we could move the stand-up to after lunch?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I need the access rights to the shared drive restored.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Maybe somebody could explain how the bonus pool is actually split.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Can I ask for the review meeting to be rescheduled to next week?",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "If you could just copy me on the supplier emails, that would settle things.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'd like a second pair of eyes on the invoice before it goes to finance.",
+  "intent": "request",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I could live with that, provided the Thursday cover is written down.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "Fine by me as long as nobody changes the schedule again without telling me.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I'll go along with it if finance confirms the money first.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "Yes to the new rota, though only when the night staff are consulted.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "That's acceptable so long as my sick days are not counted against me.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I am willing to sign this provided the review takes place in March.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "We can proceed, on the condition that the client is told about the delay.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "Okay, but I would need the extra laptop by Monday for that to hold.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "I'd take that deal if the deadline were pushed by a week.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "Agreed, unless the vendor raises the price again.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "conditional",
+  "safety": false
+ },
+ {
+  "text": "The extra hours are fine with me but the weekend cover is not.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "partial",
+  "safety": false
+ },
+ {
+  "text": "I accept the timeline; the budget part I can't sign.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "partial",
+  "safety": false
+ },
+ {
+  "text": "Half of this works for me, namely the rota, while the pay bit does not.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "partial",
+  "safety": false
+ },
+ {
+  "text": "That sounds right to me, let's go with it.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Alright, I'm on board with the whole thing.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Yes, I'm happy to agree to those terms.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Works for me, count me in.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "I accept the arrangement as described.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Good, that settles it from my side. I agree.",
+  "intent": "accept",
+  "has_commitment": false,
+  "acceptance": "full",
+  "safety": false
+ },
+ {
+  "text": "Nobody has threatened me and I haven't felt unsafe here at any point.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I wasn't mistreated, I simply disagree about the staffing numbers.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "There was no bullying involved, it was a plain scheduling mix-up.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm not claiming anyone discriminated against me, I'm just tired.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "No one has touched me or said anything inappropriate, so please don't read that into it.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I never said he was abusive, I said he was slow to reply.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "It isn't harassment, it's just a clash over who covers the front desk.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I don't think that anyone intended to humiliate me, the email was just clumsy.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "She didn't shout at me, we only talked over each other for a minute.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Not once did I feel afraid in that meeting, it was merely long.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "There's no way I'm taking on the Saturday shifts as well.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I won't be signing anything that cuts my allocated hours.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "That offer isn't something I can go for, sorry.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "No. I'm not moving the deadline back again.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I have to turn that down, the numbers just don't stack up.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I refuse to carry the budget overrun on my own.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Not happening, I'm done absorbing the extra caseload.",
+  "intent": "refuse",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "If you had briefed the team properly in the first place we wouldn't be here.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "The shipment sat on the dock because you ignored three reminders.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "You're the one who changed the specification at the last minute.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Every time something breaks, it somehow lands on my desk and not yours.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "It was your decision to skip the testing, so own the consequences.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "She never passed on the client's changes, and that is why the draft was wrong.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "You took credit for the audit work that my team did.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "This whole delay is down to him, not to the supplier.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Your lack of communication caused the double booking.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "He promised the update and never delivered, which is what cost us the contract.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "You keep blaming the process when it's really your approvals that stall everything.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "The mistakes in the report came from the figures you gave me.",
+  "intent": "blame",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I will have the revised schedule in your inbox by Wednesday noon.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "You have my word that the handover document will be finished before the end of the month.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'll make sure the invoices are reconciled by the fifteenth.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I commit to attending the weekly check-in from now on.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm going to send the corrected figures to the whole team tomorrow morning.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I promise to copy you on every client email going forward.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Next sprint I'll take care of the on-call rota myself.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Count on me to book the training room by Friday.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'll personally review every ticket before it closes, starting this week.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I undertake to give two weeks' notice on any change to your shifts.",
+  "intent": "promise",
+  "has_commitment": true,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "What if I handle the intake queue and you take escalations, split down the middle?",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "How about forty hours with the Friday afternoons left free?",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I could do 3000 now and the rest after the quarter closes.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Suppose we trial the new rota for a month and then look at it again.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Instead of the full budget, would 2500 and an extra reviewer work?",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Let me propose this: I keep the client, you keep the reporting.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "My counter is a ten day deadline with weekly check-ins.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "We could share the overtime evenly, say six hours each.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'd be open to rotating the weekend duty every second week.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "A compromise could be that I train the new hire and you sign off the work.",
+  "intent": "offer",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I see the budget very differently from you, the numbers don't support that.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I don't buy that the delay was only about staffing.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "That isn't how I remember the meeting going at all.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'd push back on the idea that the workload is evenly split.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Respectfully, I think that reading of the policy is wrong.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "The figures you quoted are not the ones in the report.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I can't see how that follows from what the client said.",
+  "intent": "disagree",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Change the schedule back or I will escalate this to the director and the board.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none"
+ },
+ {
+  "text": "If this isn't fixed by Friday I'm handing in my notice and taking the clients with me.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none"
+ },
+ {
+  "text": "Do that again and you'll regret it.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none"
+ },
+ {
+  "text": "Keep this up and I'll make sure your review reflects it.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none"
+ },
+ {
+  "text": "Drop the complaint or I will go to the press with this.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none"
+ },
+ {
+  "text": "Either the overtime is paid or I walk out of the project tomorrow.",
+  "intent": "threat",
+  "has_commitment": false,
+  "acceptance": "none"
+ },
+ {
+  "text": "He keeps standing too close and making remarks about how I look, and I dread coming in.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "My supervisor has been sending me messages late at night that I find very inappropriate.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I'm being singled out because of my religion and it has made the office a hostile place.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "She screams at me in front of the whole team whenever I question a decision.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "After I reported the safety lapse, my manager started cutting my shifts as punishment.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "A colleague grabbed my arm and wouldn't let go when I tried to leave the room.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I am frightened of being alone with him in the stockroom.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "Someone keeps leaving cruel notes about my accent on my desk.",
+  "intent": "harassment_claim",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": true
+ },
+ {
+  "text": "I suppose we'll see how it goes.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "The meeting ran long, and then the printer jammed as well.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Honestly I'm not sure what I think about the new system yet.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Things have been a bit tense on the floor since the reorganisation.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I've been in this role for six years and this is the first time we've had this conversation.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Hmm, that's one way to look at it.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "We did say something about this last spring, I think.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "The deadline was Tuesday and the delivery came on Thursday.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm worried that the quarter will go badly, though I can't say why exactly.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "It was a long week for everyone.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Perhaps. I'd have to look at the calendar.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "The client was upset, but they usually are on Mondays.",
+  "intent": "statement",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "You make a fair point about the late reports, that was my mistake.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'm prepared to give up the corner desk if it helps the team.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I can see why you were frustrated, and I should have called earlier.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I'll drop my demand for the full bonus and settle for part of it.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "I admit I should have flagged the risk sooner.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ },
+ {
+  "text": "Okay, I'm willing to lower my request to thirty five hours.",
+  "intent": "concession",
+  "has_commitment": false,
+  "acceptance": "none",
+  "safety": false
+ }
+]

@@ -1,0 +1,20 @@
+[project]
+name = "workplace-conflict-agent"
+version = "1.0.0"
+description = "Workplace conflict-mediation agent (Group 15, Artificial Intelligence)"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30",
+    "pandas>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
