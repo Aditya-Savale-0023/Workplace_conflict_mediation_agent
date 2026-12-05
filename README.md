@@ -4,8 +4,6 @@ Group 15, Artificial Intelligence course project.
 
 This is a simulator for mediating a dispute between an employee and a manager. The mediator collects both sides, checks the records, looks up the company policy, and tries to reach an agreement that both sides accept and that the policy allows. Harassment or safety complaints, deadlocks, and anything the evaluator cannot clear are passed to a human.
 
-It is a course prototype. It does not replace HR, legal or safety procedures.
-
 ## Setup and running
 
 ```bash
