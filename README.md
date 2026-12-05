@@ -35,7 +35,7 @@ python -m strategy.pacing_linear --rollout --scenarios 700   # pacing policy, ab
 
 Reports go to `reports/`. If you use `uv`, run `uv sync` and then `uv run streamlit run app.py`. There are no extra dependencies, the NLU model and the learner are plain Python.
 
-Ollama is optional. Without it the mediator and the parties use generated text and everything else works the same. To use a local model, install [Ollama](https://ollama.com), run `ollama pull llama3.2:3b`, copy `.env.example` to `.env`, and run `python check_ollama.py`. That script reports whether the model is actually being used and how many of its replies were thrown away. It also sends fourteen hostile or ambiguous messages through the interactive engine, to check that none of them produces an acceptance or approval and that real safety claims still escalate.
+Ollama is used. Without it the mediator and the parties use generated text and everything else works the same. To use a local model, install [Ollama](https://ollama.com), run `ollama pull llama3.2:3b`, copy `.env.example` to `.env`, and run `python check_ollama.py`. That script reports whether the model is actually being used and how many of its replies were thrown away. It also sends fourteen hostile or ambiguous messages through the interactive engine, to check that none of them produces an acceptance or approval and that real safety claims still escalate.
 
 ## How the course modules map to the code
 
